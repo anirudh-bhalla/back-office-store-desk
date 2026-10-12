@@ -1,6 +1,6 @@
-# Deskline
+# Back office store desk
 
-Clickable prototype of an in-store try-on desk. Fake customers. Product rules you can drive.
+Clickable prototype of a back-office store desk for try-on orders. Fake customers. Product rules you can drive.
 
 - Ordered cards show **shipment** only: Ordered · Partial ordered · Partial shipped · Shipped.
 - Card date appears only after the first live SKU ships.

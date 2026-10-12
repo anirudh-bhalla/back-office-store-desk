@@ -104,8 +104,8 @@ export default function App() {
     <div className="app">
       <aside className="nav">
         <div className="brand">
-          Deskline
-          <span>In-store try-on desk</span>
+          Back office
+          <span>Store desk</span>
         </div>
         <button type="button" className="nav-item is-on">
           Try-on desk
