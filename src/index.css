@@ -57,8 +57,7 @@ body {
   font-family: ui-sans-serif, system-ui, sans-serif;
 }
 
-.nav-item,
-.speak-btn {
+.nav-item {
   text-align: left;
   border: 0;
   background: transparent;
@@ -68,20 +67,12 @@ body {
   font: inherit;
 }
 
-.nav-item.is-on,
-.speak-btn {
+.nav-item.is-on {
   background: #2a5168;
 }
 
 .nav-item:disabled {
   opacity: 0.4;
-}
-
-.speak-btn {
-  margin-top: auto;
-  cursor: pointer;
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 0.8rem;
 }
 
 .list {
@@ -311,13 +302,3 @@ body {
   width: 100%;
 }
 
-.talk ol {
-  padding-left: 1.2rem;
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 0.92rem;
-  line-height: 1.45;
-}
-
-.talk li {
-  margin-bottom: 10px;
-}

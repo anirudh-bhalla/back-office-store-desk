@@ -25,7 +25,6 @@ export default function App() {
   const [tab, setTab] = useState("ordered");
   const [selectedId, setSelectedId] = useState("DL-224");
   const [printOpen, setPrintOpen] = useState(false);
-  const [speakOpen, setSpeakOpen] = useState(false);
   const [toast, setToast] = useState("");
 
   const selected = orders.find((o) => o.id === selectedId) ?? orders[0];
@@ -106,16 +105,13 @@ export default function App() {
       <aside className="nav">
         <div className="brand">
           Deskline
-          <span>Personal proto · not a client build</span>
+          <span>In-store try-on desk</span>
         </div>
         <button type="button" className="nav-item is-on">
           Try-on desk
         </button>
         <button type="button" className="nav-item" disabled>
           Catalog (out)
-        </button>
-        <button type="button" className="speak-btn" onClick={() => setSpeakOpen(true)}>
-          90-second talk track
         </button>
       </aside>
 
@@ -245,36 +241,6 @@ export default function App() {
                 Print
               </button>
             </div>
-          </div>
-        </div>
-      ) : null}
-
-      {speakOpen ? (
-        <div className="modal" role="dialog">
-          <div className="talk">
-            <h2>What to say</h2>
-            <ol>
-              <li>
-                <strong>What this is.</strong> I built this in Cursor to prove product locks before engineering —
-                fake data, real rules. Not the client app.
-              </li>
-              <li>
-                <strong>Maya Park (DL-224).</strong> Still Ordered. Chip is Partial shipped. Tick Delivered — no
-                print. Confirm — print, card stays Ordered until the last SKU.
-              </li>
-              <li>
-                <strong>Mara (red).</strong> All cancelled stays Ordered. No trial chip.
-              </li>
-              <li>
-                <strong>Lea.</strong> Appointment on the header, no date on the card until something ships.
-              </li>
-              <li>
-                <strong>Jonas (At branch).</strong> Now Call customer. Trial lives here, not on Ordered.
-              </li>
-            </ol>
-            <button type="button" className="primary" onClick={() => setSpeakOpen(false)}>
-              Close
-            </button>
           </div>
         </div>
       ) : null}
